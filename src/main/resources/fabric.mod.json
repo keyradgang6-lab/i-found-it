@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "local_ai_scanner",
+  "version": "${version}",
+  "name": "Local AI Scanner",
+  "description": "A client-side local-world search and utility overlay for testing and education.",
+  "authors": ["DayRex"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/local_ai_scanner/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.dayrex.locala_scanner.LocalAiScannerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
